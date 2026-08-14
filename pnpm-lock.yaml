@@ -175,11 +175,11 @@ catalogs:
       specifier: 1.5.6
       version: 1.5.6
     '@tryghost/mongo-knex':
-      specifier: 0.10.1
-      version: 0.10.1
+      specifier: 0.11.0
+      version: 0.11.0
     '@tryghost/nql':
-      specifier: 0.13.1
-      version: 0.13.1
+      specifier: 0.13.2
+      version: 0.13.2
     '@tryghost/nql-lang':
       specifier: 0.6.6
       version: 0.6.6
@@ -750,7 +750,7 @@ importers:
         version: 1.5.6
       '@tryghost/nql':
         specifier: 'catalog:'
-        version: 0.13.1(supports-color@10.2.2)
+        version: 0.13.2(supports-color@10.2.2)
       '@tryghost/nql-lang':
         specifier: 'catalog:'
         version: 0.6.6
@@ -1151,7 +1151,7 @@ importers:
         version: link:../../packages/i18n
       '@tryghost/nql':
         specifier: 'catalog:'
-        version: 0.13.1(supports-color@10.2.2)
+        version: 0.13.2(supports-color@10.2.2)
       '@types/react':
         specifier: catalog:react17
         version: 17.0.93
@@ -1299,7 +1299,7 @@ importers:
         version: 1.5.6
       '@tryghost/nql':
         specifier: 'catalog:'
-        version: 0.13.1(supports-color@10.2.2)
+        version: 0.13.2(supports-color@10.2.2)
       '@tryghost/nql-string':
         specifier: workspace:*
         version: link:../../packages/nql-string
@@ -2277,7 +2277,7 @@ importers:
         version: 1.0.43(supports-color@10.2.2)
       '@tryghost/mongo-knex':
         specifier: 'catalog:'
-        version: 0.10.1(supports-color@10.2.2)
+        version: 0.11.0(supports-color@10.2.2)
       '@tryghost/mongo-utils':
         specifier: 0.6.5
         version: 0.6.5
@@ -2292,7 +2292,7 @@ importers:
         version: 2.3.1(debug@4.4.3(supports-color@10.2.2))(supports-color@10.2.2)
       '@tryghost/nql':
         specifier: 'catalog:'
-        version: 0.13.1(supports-color@10.2.2)
+        version: 0.13.2(supports-color@10.2.2)
       '@tryghost/nql-lang':
         specifier: 'catalog:'
         version: 0.6.6
@@ -4000,7 +4000,7 @@ importers:
         version: link:../../configs/vitest
       '@tryghost/nql':
         specifier: 'catalog:'
-        version: 0.13.1(supports-color@10.2.2)
+        version: 0.13.2(supports-color@10.2.2)
       '@types/node':
         specifier: 'catalog:'
         version: 22.20.1
@@ -28516,7 +28516,7 @@ snapshots:
     dependencies:
       '@tryghost/mongo-knex': 0.10.1(supports-color@10.2.2)
       '@tryghost/mongo-utils': 0.6.5
-      '@tryghost/nql-lang': 0.6.6
+      '@tryghost/nql-lang': 0.6.7
       lodash: 4.18.1
       mingo: 2.5.3
     transitivePeerDependencies:
